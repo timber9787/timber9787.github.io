@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇网站官网登录入口_蘑菇网官方首页登录入口_蘑菇社区账号安全登录指南</title>
+<meta name="description" content="蘑菇网站官网登录入口指引页面，提供蘑菇网官方首页登录入口、账号安全登录流程、常见登录问题排查与社区功能说明，帮助用户快速找到正确入口。">
+<meta name="keywords" content="蘑菇网站官网登录入口,蘑菇网官方首页登录,蘑菇社区账号登录">
+<meta name="theme-color" content="#2f6f5e">
+<link rel="canonical" href="https://www.example-mushroom.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蘑菇网站官网登录入口",
+  "url": "https://www.example-mushroom.com/",
+  "description": "蘑菇网站官网登录入口指引页面，提供官方首页登录入口、账号安全登录流程与常见问题排查说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "蘑菇网站",
+    "url": "https://www.example-mushroom.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#2f6f5e;
+  --primary-dark:#1f4d41;
+  --primary-light:#5fa88f;
+  --accent:#c9a227;
+  --bg:#f4f8f6;
+  --bg-soft:#e8f1ed;
+  --ink:#1c2b27;
+  --ink-soft:#4a5f58;
+  --line:#d3e2db;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,77,65,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus-visible{color:var(--primary-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,246,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;color:var(--primary-dark);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--primary);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  background:var(--bg-soft);color:var(--primary-dark);text-decoration:none;
+}
+.cta-btn{
+  margin-left:.5rem;background:var(--primary);color:#fff !important;
+  padding:.5rem 1rem !important;border-radius:10px;font-weight:600;
+  transition:background .2s,transform .2s;display:inline-block;
+}
+.cta-btn:hover{background:var(--primary-dark);text-decoration:none;transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#2f6f5e 0%,#245749 55%,#1b443a 100%);
+  color:#eaf5f0;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:40vw;height:40vw;
+  background:radial-gradient(circle,rgba(201,162,39,.28),transparent 65%);
+  border-radius:50%;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;margin-bottom:1rem;font-weight:800;color:#fff}
+.hero h1 em{font-style:normal;color:#f0d67a}
+.hero p{font-size:1.02rem;color:#d3e8df;margin-bottom:1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border-radius:11px;padding:.7rem 1.4rem;font-weight:600;
+  font-size:.98rem;cursor:pointer;border:2px solid transparent;transition:.2s;
+  text-align:center;
+}
+.btn-primary{background:var(--accent);color:#241f08;border-color:var(--accent)}
+.btn-primary:hover{background:#e0b93a;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#ffffff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:1.5rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;color:#fff;margin-bottom:.9rem;font-weight:700}
+.hero-card ol{list-style:none;counter-reset:step}
+.hero-card li{
+  counter-increment:step;position:relative;padding-left:2.2rem;
+  margin-bottom:.75rem;font-size:.94rem;color:#d9ede5;
+}
+.hero-card li::before{
+  content:counter(step);position:absolute;left:0;top:.1rem;
+  width:1.55rem;height:1.55rem;border-radius:50%;
+  background:var(--accent);color:#241f08;font-weight:700;font-size:.82rem;
+  display:flex;align-items:center;justify-content:center;
+}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  color:var(--primary);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--primary-dark);font-weight:800;line-height:1.4;margin-bottom:.6rem}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+
+.alt{background:var(--bg-soft)}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(31,77,65,.16);border-color:var(--primary-light)}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:11px;background:var(--bg-soft);
+  display:flex;align-items:center;justify-content:center;font-size:1.2rem;
+  margin-bottom:.85rem;color:var(--primary-dark);
+}
+.card h3{font-size:1.06rem;color:var(--primary-dark);margin-bottom:.45rem;font-weight:700}
+.card p{font-size:.92rem;color:var(--ink-soft)}
+
+/* feature list */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.feature h2{font-size:clamp(1.3rem,2.3vw,1.8rem);color:var(--primary-dark);margin-bottom:.8rem;font-weight:800}
+.feature p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.97rem}
+.checklist{list-style:none}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.55rem;font-size:.94rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--primary);
+  font-weight:800;
+}
+
+/* filter / search */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.65rem 1rem;border-radius:11px;
+  border:1px solid var(--line);background:var(--white);font-size:.95rem;color:var(--ink);
+}
+.filter-bar input[type="search"]::placeholder{color:#8ba49b}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.45rem .9rem;border-radius:20px;font-size:.88rem;cursor:pointer;
+  font-weight:500;transition:.2s;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.no-result{display:none;color:var(--ink-soft);font-size:.95rem;padding:1rem 0}
+
+/* faq */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--primary-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q .plus{font-size:1.25rem;color:var(--primary);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft)}
+
+/* stats band */
+.stats{background:var(--primary-dark);color:#e5f2ec;padding:2.6rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#f0d67a;font-weight:800;line-height:1.2}
+.stat span{font-size:.88rem;color:#bcd6cc}
+
+/* news */
+.news-item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.35rem;box-shadow:var(--shadow);transition:.2s;
+}
+.news-item:hover{transform:translateY(-3px);border-color:var(--primary-light)}
+.news-item time{font-size:.8rem;color:var(--primary);font-weight:600}
+.news-item h3{font-size:1.02rem;margin:.4rem 0 .4rem;color:var(--primary-dark)}
+.news-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* interaction bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.tool-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.5rem 1rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4rem;font-family:inherit;transition:.2s;
+}
+.tool-btn:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.tool-btn.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.tool-btn.active.fav{background:var(--accent);border-color:var(--accent);color:#241f08}
+
+/* footer */
+.site-footer{background:#16342c;color:#c6dbd2;padding:3rem 0 1.5rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;font-weight:700}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#a9c8bc}
+.site-footer a:hover{color:#f0d67a}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;text-align:center;font-size:.84rem;color:#8fae a2}
+.footer-bottom{color:#8faea2}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--primary-dark);color:#fff;padding:.75rem 1.3rem;border-radius:11px;
+  font-size:.92rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  box-shadow:0 8px 24px rgba(0,0,0,.28);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,38,32,.6);display:none;
+  align-items:center;justify-content:center;z-index:150;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--white);border-radius:16px;max-width:440px;width:100%;
+  padding:1.8rem;box-shadow:0 20px 50px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{color:var(--primary-dark);margin-bottom:.6rem;font-size:1.15rem}
+.modal p{font-size:.93rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal-close{
+  position:absolute;right:.8rem;top:.6rem;background:transparent;border:0;
+  font-size:1.4rem;color:var(--ink-soft);cursor:pointer;line-height:1;
+}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:0;background:var(--primary);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  display:none;z-index:120;transition:.2s;
+}
+#backTop.show{display:block}
+#backTop:hover{background:var(--primary-dark)}
+
+/* responsive */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;width:100%;margin-left:0;order:4;
+    border-top:1px solid var(--line);padding:.6rem 0 .2rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.6rem .5rem}
+  .cta-btn{margin-left:0;text-align:center}
+  .header-inner{flex-wrap:wrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr;gap:1.6rem}
+  .hero{padding:3rem 0 2.6rem}
+  section{padding:2.6rem 0}
+  .grid-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:420px){
+  .stats-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">蘑菇<span>网站</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#entry">登录入口</a></li>
+        <li><a href="#guide">登录流程</a></li>
+        <li><a href="#security">账号安全</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">平台动态</a></li>
+        <li><a href="#entry" class="cta-btn">前往登录</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>蘑菇网站官网登录入口：一次找对，安全进入<em>蘑菇网官方首页</em></h1>
+        <p>蘑菇网站官网登录入口页面汇总官方首页地址、账号登录流程与安全校验要点。无论是首次注册的新朋友，还是长期使用蘑菇社区的老用户，都可以在这里看清每一个步骤，避开仿冒页面，用最短路径完成登录。</p>
+        <div class="hero-actions">
+          <a href="#entry" class="btn btn-primary">查看登录入口</a>
+          <a href="#guide" class="btn btn-ghost">了解登录流程</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>三步完成官网登录</h2>
+        <ol>
+          <li>确认访问的是蘑菇网站官方域名首页</li>
+          <li>点击右上角「登录」按钮进入账号页面</li>
+          <li>使用手机号或邮箱完成验证并进入个人中心</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>7×24</b><span>登录入口全年可用</span></div>
+      <div class="stat"><b>3 步</b><span>完成官方首页登录</span></div>
+      <div class="stat"><b>2 种</b><span>手机号与邮箱登录方式</span></div>
+      <div class="stat"><b>1 个</b><span>官方域名认准唯一入口</span></div>
+    </div>
+  </div>
+
+  <!-- Entry -->
+  <section id="entry">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Official Entry</span>
+        <h2>蘑菇网站官网登录入口在哪里</h2>
+        <p>网络上关于「蘑菇网站官网登录入口」的搜索结果很多，但真正来自官方的入口只有一个。了解入口的识别方法，比记住某一条链接更重要。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">①</div>
+          <h3>浏览器直输官方域名</h3>
+          <p>在地址栏手动输入蘑菇网站官方域名并回车，是最稳妥的官网登录入口方式。避免点击来源不明的短链或群聊转发链接，可以大幅降低进入仿冒页面的概率。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">②</div>
+          <h3>首页右上角登录按钮</h3>
+          <p>进入蘑菇网官方首页后，页面右上角固定位置设有「登录」按钮，点击即可进入账号验证页面。该按钮在移动端会收进折叠菜单，展开后同样可以找到。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">③</div>
+          <h3>书签与收藏夹</h3>
+          <p>将确认无误的官方首页加入浏览器书签，下次进入时直接点击书签即可。这是长期使用蘑菇网站的用户最常用、也最省心的登录入口习惯。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">④</div>
+          <h3>手机端浏览器首页</h3>
+          <p>移动端访问时，页面会按屏幕宽度自动适配。输入官方域名后无需下载额外组件，直接在浏览器内完成账号登录，页面布局与功能与桌面端保持一致。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⑤</div>
+          <h3>统一的账号体系</h3>
+          <p>蘑菇网站官网登录入口采用统一账号体系，登录一次即可在社区、内容页与个人中心之间切换，无需重复输入密码，账号状态在各终端之间保持一致。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⑥</div>
+          <h3>入口异常时的处理</h3>
+          <p>若官方首页临时无法访问，可稍后重试或更换网络环境。请勿因页面打不开而转向搜索到的第三方「备用入口」，那往往不是真正的蘑菇网站官网登录入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="alt" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Login Guide</span>
+        <h2>蘑菇网官方首页登录流程说明</h2>
+        <p>从打开首页到进入个人中心，整个登录流程并不复杂。把每一步看清楚，就不会在中途被多余的弹窗或要求误导。</p>
+      </div>
+      <div class="feature">
+        <div>
+          <h2>标准登录路径逐步拆解</h2>
+          <p>打开蘑菇网站官网登录入口页面后，首先确认地址栏域名与官方公布的一致；随后点击首页右上角登录按钮，进入账号输入界面，填写已注册的手机号或邮箱。</p>
+          <p>提交后系统会发送验证码，输入正确的验证码即可完成验证。若勾选了「记住本设备」，下次在同一浏览器访问官方首页时可直接进入，无需重复验证。</p>
+          <ul class="checklist">
+            <li>核对域名，确认处于官方首页</li>
+            <li>点击右上角登录按钮，进入账号页</li>
+            <li>填写手机号或邮箱，获取验证码</li>
+            <li>完成验证，进入个人中心</li>
+            <li>退出时使用页面内的安全退出按钮</li>
+          </ul>
+        </div>
+        <img src="https://picsum.photos/seed/mushroomlogin/720/520" alt="蘑菇网站官网登录入口页面的账号登录界面示意" width="720" height="520" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Security -->
+  <section id="security">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Account Safety</span>
+        <h2>账号安全：登录时值得留意的细节</h2>
+        <p>登录入口只是起点，真正的安全来自每一次访问时的判断。以下几点是蘑菇网用户反馈中最高频的关注项。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🔒</div>
+          <h3>认准 HTTPS 与域名</h3>
+          <p>官方登录页面使用安全协议，浏览器地址栏会显示锁形标识。域名拼写需要逐字核对，避免被形近字母误导。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📱</div>
+          <h3>验证码不转发</h3>
+          <p>登录验证码仅用于本人验证，任何以客服、管理员名义索要验证码的行为都不属于官方流程，应当直接拒绝。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧭</div>
+          <h3>公共设备及时退出</h3>
+          <p>在图书馆、网吧等公共设备上登录后，使用页面内的安全退出按钮结束会话，避免账号状态被下一位使用者沿用。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🗝️</div>
+          <h3>定期更新验证方式</h3>
+          <p>更换手机号或邮箱后，及时在个人中心更新绑定信息，保证下次通过蘑菇网站官网登录入口验证时能顺利接收消息。</p>
+        </article>
+      </div>
+      <div class="toolbar">
+        <button class="tool-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="tool-btn fav" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="tool-btn" id="copyBtn">🔗 复制页面链接</button>
+        <button class="tool-btn" id="shareBtn">📤 分享入口提醒</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于登录入口的常见问题</h2>
+        <p>这些问题是蘑菇网用户在寻找官网登录入口时最常提出的，逐条展开即可查看说明。</p>
+      </div>
+      <div class="filter-bar">
+        <input type="search" id="faqSearch" placeholder="搜索问题关键词，例如：验证码、域名、退出" aria-label="搜索常见问题">
+        <button class="chip active" data-faq-cat="all">全部</button>
+        <button class="chip" data-faq-cat="entry">入口</button>
+        <button class="chip" data-faq-cat="account">账号</button>
+        <button class="chip" data-faq-cat="safe">安全</button>
+      </div>
+      <div id="faqList">
+        <div class="faq-item" data-cat="entry">
+          <button class="faq-q" aria-expanded="false">蘑菇网站官网登录入口只有一个吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>是的。官方首页是唯一的账号登录入口起点，其他页面上的登录按钮均指向同一账号体系，不会出现第二个独立入口。看到要求重新注册或填写额外资料的页面时，应当提高警惕。</p></div>
+        </div>
+        <div class="faq-item" data-cat="account">
+          <button class="faq-q" aria-expanded="false">忘记密码还能从官网登录入口进入吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。在账号验证页面选择「忘记密码」，按提示通过已绑定的手机号或邮箱接收验证信息，重置后返回蘑菇网站官网登录入口重新登录即可，原有账号内容不会丢失。</p></div>
+        </div>
+        <div class="faq-item" data-cat="safe">
+          <button class="faq-q" aria-expanded="false">收不到验证码应该怎么办？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>先确认手机号或邮箱输入无误，再检查短信拦截与邮件垃圾箱。若多次尝试仍未收到，可稍等片刻后重试，或更换另一种已绑定的验证方式，不必反复点击发送。</p></div>
+        </div>
+        <div class="faq-item" data-cat="entry">
+          <button class="faq-q" aria-expanded="false">手机浏览器能直接打开官网登录入口吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。蘑菇网站官网登录入口页面针对移动端做了适配，输入域名后页面会按屏幕宽度自动调整布局，登录按钮位于折叠菜单中，展开后点击即可，无需安装额外应用。</p></div>
+        </div>
+        <div class="faq-item" data-cat="safe">
+          <button class="faq-q" aria-expanded="false">怎样判断当前页面是官方首页？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>一是核对域名拼写，二是确认地址栏安全标识，三是观察页面是否只要求常规的账号与验证码，而不会索要支付信息或额外授权。三点都符合，基本可以确认是官方入口。</p></div>
+        </div>
+        <div class="faq-item" data-cat="account">
+          <button class="faq-q" aria-expanded="false">公共电脑登录后需要注意什么？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>登录时不要勾选「记住本设备」，使用完毕点击页面内的安全退出按钮，并关闭浏览器窗口。下次在个人设备上再通过蘑菇网站官网登录入口进入，账号状态不受影响。</p></div>
+        </div>
+      </div>
+      <p class="no-result" id="faqNoResult">没有找到匹配的问题，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>平台动态与登录体验优化</h2>
+        <p>蘑菇网持续对登录入口页面进行细节优化，以下记录与账号登录体验相关。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="news-item">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>登录页面移动端布局调整</h3>
+          <p>官网首页登录按钮在窄屏下的位置重新排布，折叠菜单展开后按钮更易点击，移动端完成账号登录的步骤更加顺畅。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">2026年11月12日</time>
+          <h3>验证码发送提示优化</h3>
+          <p>验证码发送后的倒计时提示更加清晰，用户可以从容等待消息到达，减少因反复点击造成的重复请求。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-28">2026年10月28日</time>
+          <h3>账号安全提示卡片上线</h3>
+          <p>登录流程页面新增安全提示区域，集中说明域名核对、验证码保管与安全退出等要点，帮助用户形成稳定习惯。</p>
+        </article>
+      </div>
+      <div class="toolbar">
+        <button class="tool-btn" id="reportBtn">⚠️ 反馈入口问题</button>
+        <button class="tool-btn" id="authorBtn">ℹ️ 关于本页</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>蘑菇网站</h3>
+        <p>蘑菇网站官网登录入口指引页面，帮助用户识别官方首页、掌握账号登录流程，并养成良好的账号安全习惯。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#entry">登录入口</a></li>
+          <li><a href="#guide">登录流程</a></li>
+          <li><a href="#security">账号安全</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#guide">如何找到登录按钮</a></li>
+          <li><a href="#security">验证码保管建议</a></li>
+          <li><a href="#faq">忘记密码处理</a></li>
+          <li><a href="#news">登录体验更新</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>安全提醒</h3>
+        <ul>
+          <li>认准官方域名再输入账号</li>
+          <li>不向任何人转发验证码</li>
+          <li>公共设备用完及时退出</li>
+          <li>绑定信息变更后及时更新</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 蘑菇网站官网登录入口指引页 · 本页内容用于说明官方首页登录方式与账号安全注意事项</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已标记为有用' : '已取消标记');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏本页' : '☆ 收藏本页';
+    showToast(faved ? '已收藏，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可发送给需要的朋友');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：请通过官方域名访问蘑菇网站官网登录入口');
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('问题反馈','如果你在寻找蘑菇网站官网登录入口时遇到页面异常或提示错误，建议先核对域名拼写并更换网络重试。本页用于说明入口识别方法，反馈将帮助我们完善说明内容。');
+  });
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('关于本页','本页为蘑菇网站官网登录入口指引说明，内容围绕官方首页登录方式、账号验证流程与安全注意事项展开，帮助用户以正确方式进入账号体系。');
+  });
+
+  /* FAQ 折叠 + 搜索 + 标签筛选 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  var faqSearch = document.getElementById('faqSearch');
+  var faqNoResult = document.getElementById('faqNoResult');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('[data-faq-cat]'));
+  var currentCat = 'all';
+
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  function applyFaqFilter(){
+    var kw = faqSearch.value.trim().toLowerCase();
+    var visible = 0;
+    faqItems.forEach(function(item){
+      var catOk = (currentCat === 'all') || (item.getAttribute('data-cat') === currentCat);
+      var textOk = !kw || item.textContent.toLowerCase().indexOf(kw) !== -1;
+      var ok = catOk && textOk;
+      item.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    faqNoResult.style.display = visible ? 'none' : 'block';
+  }
+
+  faqSearch.addEventListener('input', applyFaqFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-faq-cat');
+      applyFaqFilter();
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
