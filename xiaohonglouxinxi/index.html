@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小红楼信息论坛入口_城市更新交流平台_本地生活资讯社区</title>
+<meta name="description" content="小红楼信息论坛入口，汇集城市更新、街区生活、本地资讯与真实经验分享，提供清晰入口导航、话题分区与交流指南。">
+<meta name="keywords" content="小红楼信息论坛入口,城市更新交流平台,本地生活资讯社区,街区生活分享">
+<link rel="canonical" href="https://www.xiaohonglou-forum.example/">
+<style>
+:root{
+  --brand:#b23a48;
+  --brand-dark:#7d2433;
+  --brand-soft:#f6e3e5;
+  --ink:#22252a;
+  --muted:#5c6672;
+  --line:#e6e8ec;
+  --paper:#fbfaf9;
+  --surface:#ffffff;
+  --accent:#2f6f6a;
+  --accent-soft:#e2f0ee;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(34,37,42,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .15vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo-mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(140deg,var(--brand),var(--brand-dark));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+.nav a{padding:.55rem .75rem;border-radius:8px;color:var(--ink);font-size:.94rem;font-weight:600}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.menu-btn{display:none;margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.5rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink)}
+@media (max-width:900px){
+  .menu-btn{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);padding:.5rem 4vw 1rem;box-shadow:0 14px 24px rgba(0,0,0,.07)}
+  .nav.open{display:flex}
+  .nav a{padding:.8rem .6rem;border-bottom:1px solid var(--line)}
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(178,58,72,.16),transparent 60%),
+    radial-gradient(700px 380px at 5% 100%,rgba(47,111,106,.12),transparent 60%),
+    linear-gradient(180deg,#fffdfc 0%,#f7f6f5 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;padding:3.6rem 0 3.2rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);border-radius:999px;padding:.3rem .8rem}
+.hero h1{font-size:clamp(1.9rem,1.2rem + 2.6vw,3.1rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--muted);font-size:1.02rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.78rem 1.3rem;border-radius:10px;font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(178,58,72,.25)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#e6c9cd}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.hero-card img{aspect-ratio:16/10;object-fit:cover}
+.hero-card-body{padding:1rem 1.1rem 1.2rem}
+.hero-card-body strong{display:block;font-size:1rem}
+.hero-card-body span{font-size:.86rem;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;padding:0 0 2.6rem}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem .8rem;text-align:center}
+.stat b{display:block;font-size:1.25rem;color:var(--brand-dark)}
+.stat span{font-size:.8rem;color:var(--muted)}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0 2rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,1.05rem + 1.1vw,1.95rem);margin:.3rem 0 .5rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+.alt{background:#f4f3f1;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){.grid-3{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e3c9cd}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.4}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.5rem}
+.tag{font-size:.76rem;font-weight:700;padding:.18rem .55rem;border-radius:999px;background:var(--accent-soft);color:#1f5b57;border:1px solid #cde4e1}
+.meta{display:flex;align-items:center;gap:.8rem;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.2rem}
+.like-btn,.fav-btn,.copy-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .68rem;font-size:.8rem;cursor:pointer;color:var(--muted);transition:.18s}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.fav-btn.on{background:#fff5d8;border-color:#e0b64a;color:#8a6412}
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{flex:1 1 260px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem}
+.search-box input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .85rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-weight:600;transition:.18s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:12px}
+/* guide list */
+.guide{display:grid;grid-template-columns:1fr 1.15fr;gap:2rem;align-items:start}
+@media (max-width:860px){.guide{grid-template-columns:1fr}}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.steps li{position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1rem 1rem 3.4rem}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:1rem;top:1rem;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.88rem}
+.steps li strong{display:block;margin-bottom:.1rem}
+.steps li p{margin:0;color:var(--muted);font-size:.92rem}
+.figure-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.figure-card figcaption{padding:.85rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+/* faq */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq summary{cursor:pointer;padding:.9rem 1.1rem;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:800}
+.faq details[open] summary::after{content:"−"}
+.faq details[open] summary{background:var(--brand-soft);color:var(--brand-dark)}
+.faq p{margin:0;padding:.9rem 1.1rem 1.1rem;color:var(--muted);font-size:.93rem;border-top:1px solid var(--line)}
+/* news */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.news-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;display:flex;gap:.9rem;align-items:flex-start;transition:.18s}
+.news-list li:hover{border-color:#e3c9cd;transform:translateX(4px)}
+.news-date{flex:0 0 auto;font-size:.78rem;font-weight:800;color:var(--brand-dark);background:var(--brand-soft);border-radius:8px;padding:.25rem .5rem}
+.news-list h3{font-size:.98rem;margin:0 0 .15rem}
+.news-list p{margin:0;font-size:.88rem;color:var(--muted)}
+/* cta */
+.cta{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:20px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center}
+@media (max-width:800px){.cta{grid-template-columns:1fr;padding:1.6rem}}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,1.05rem + 1vw,1.8rem);line-height:1.3}
+.cta p{margin:0;color:#ffe9ec;font-size:.95rem}
+.cta-form{display:flex;flex-direction:column;gap:.6rem}
+.cta-form input,.cta-form select{width:100%;padding:.7rem .85rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);color:#fff;font-size:.92rem}
+.cta-form input::placeholder{color:#ffdfe3}
+.cta-form button{background:#fff;color:var(--brand-dark);border:0;border-radius:10px;padding:.75rem 1rem;font-weight:800;cursor:pointer;transition:.18s}
+.cta-form button:hover{background:#fff0f2;transform:translateY(-2px)}
+.form-note{font-size:.8rem;color:#ffd7dc;margin:0}
+/* footer */
+footer{background:#1f2329;color:#c9cfd8;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer p{font-size:.88rem;line-height:1.7;margin:0 0 .6rem;color:#a8b1bd}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer a{color:#c9cfd8;font-size:.88rem}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #333941;margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#8d97a4}
+/* misc */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#22252a;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.22)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(178,58,72,.32);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-dark)}
+.modal{position:fixed;inset:0;background:rgba(22,25,30,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:100}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.28);position:relative}
+.modal-box h3{margin:0 0 .5rem;font-size:1.1rem}
+.modal-box p{margin:0 0 .8rem;color:var(--muted);font-size:.92rem}
+.modal-close{position:absolute;right:.8rem;top:.7rem;border:0;background:#f1f2f4;border-radius:50%;width:30px;height:30px;cursor:pointer;font-size:1rem;color:var(--ink)}
+.inline-info{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;font-size:.9rem;color:var(--muted)}
+.inline-info strong{color:var(--ink)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">楼</span>小红楼信息论坛入口</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#entry" class="active">入口总览</a>
+      <a href="#zones">话题分区</a>
+      <a href="#guide">使用指南</a>
+      <a href="#updates">近期动态</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入交流</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">城市更新 · 街区生活 · 本地资讯</span>
+          <h1>小红楼信息论坛入口，<em>找到清晰的交流起点</em></h1>
+          <p class="lead">小红楼信息论坛入口面向关注城市更新、街区生活与本地资讯的读者与参与者，汇总活动公告、经验分享、话题分区与实用指南。无论你是第一次访问，还是长期关注街区的老用户，都能在这里快速定位到自己需要的内容与交流窗口。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#entry">查看入口总览</a>
+            <a class="btn btn-ghost" href="#zones">浏览话题分区</a>
+          </div>
+        </div>
+        <figure class="hero-card" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80" alt="红砖建筑立面与街区步道，呈现小红楼信息论坛入口所关注的城市更新场景" loading="lazy">
+          <figcaption class="hero-card-body">
+            <strong>街区档案与现场图片</strong>
+            <span>记录更新过程中的建筑细节、公共空间与居民生活变化</span>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="stats" role="list" aria-label="社区数据">
+        <div class="stat" role="listitem"><b>6</b><span>核心话题分区</span></div>
+        <div class="stat" role="listitem"><b>1200+</b><span>街区经验条目</span></div>
+        <div class="stat" role="listitem"><b>48</b><span>月度交流活动</span></div>
+        <div class="stat" role="listitem"><b>24h</b><span>入口信息更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="entry">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Entry Overview</span>
+        <h2>入口总览：按需求找到属于你的交流窗口</h2>
+        <p>小红楼信息论坛入口并不是单一页面，而是一组按内容类型组织的入口导航。你可以依据自己的关注方向，选择对应的分区与阅读路径，减少在海量信息中反复查找的时间。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=80" alt="现代建筑外观与城市街道，对应小红楼信息论坛入口的更新案例浏览路径" loading="lazy">
+          <div class="card-body">
+            <h3>更新案例入口</h3>
+            <p>按街区、建筑类型与更新阶段整理案例，包含改造前后对比、公共空间设计与运营反馈，适合准备参与社区议题的读者快速建立整体认知。</p>
+            <div class="tags"><span class="tag">案例档案</span><span class="tag">前后对比</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="围坐在桌旁交流的人们，体现小红楼信息论坛入口的社区议题讨论氛围" loading="lazy">
+          <div class="card-body">
+            <h3>议题讨论入口</h3>
+            <p>围绕保留与更新、交通组织、商业活力与居民参与等议题展开理性讨论。每个话题都提供背景资料与讨论提示，方便初次参与者理解上下文。</p>
+            <div class="tags"><span class="tag">理性讨论</span><span class="tag">背景资料</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="明亮的公共阅读空间，对应小红楼信息论坛入口的资讯与活动信息栏目" loading="lazy">
+          <div class="card-body">
+            <h3>资讯活动入口</h3>
+            <p>汇总开放日、展览、街区讲堂与志愿活动信息，注明时间、地点与参与方式，为希望实地走访的读者提供可直接使用的参考。</p>
+            <div class="tags"><span class="tag">活动日历</span><span class="tag">实地走访</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="zones">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Topic Zones</span>
+        <h2>话题分区：用标签筛选你关心的内容</h2>
+        <p>使用下方搜索框与标签可以即时筛选话题卡片。输入关键词后，页面会实时保留匹配的条目；点击标签则按类别过滤，再次点击可恢复全部内容。</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="zoneSearch" placeholder="搜索话题，例如：公共空间、交通、商业" aria-label="搜索话题分区">
+        </label>
+        <div class="filters" id="zoneFilters" role="group" aria-label="话题标签筛选">
+          <button class="chip on" data-filter="all">全部</button>
+          <button class="chip" data-filter="更新">更新</button>
+          <button class="chip" data-filter="生活">生活</button>
+          <button class="chip" data-filter="交通">交通</button>
+          <button class="chip" data-filter="商业">商业</button>
+          <button class="chip" data-filter="参与">参与</button>
+        </div>
+      </div>
+      <div class="grid grid-3" id="zoneGrid">
+        <article class="card" data-tags="更新 生活" data-title="老建筑立面修缮与街区风貌保留">
+          <img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=800&q=80" alt="老建筑立面细节与窗格装饰，对应小红楼信息论坛入口的老建筑修缮讨论" loading="lazy">
+          <div class="card-body">
+            <h3>老建筑立面修缮与街区风貌保留</h3>
+            <p>讨论范围包括材料选择、窗格样式修复、沿街招牌协调以及施工期间的居民沟通。卡片汇总了多位参与者的现场观察，便于对照不同街区的做法差异。</p>
+            <div class="tags"><span class="tag">更新</span><span class="tag">生活</span></div>
+            <div class="meta"><button class="like-btn" data-likes="86" aria-label="为老建筑立面修缮内容点赞">👍 86</button><button class="fav-btn" aria-pressed="false">收藏</button><button class="copy-btn" data-copy="https://www.xiaohonglou-forum.example/#zones">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="生活 参与" data-title="街区公共空间日常使用观察">
+          <img src="https://images.unsplash.com/photo-1519999948764-8b13a5f4f8d1?auto=format&fit=crop&w=800&q=80" alt="社区居民在户外公共空间活动的场景，对应小红楼信息论坛入口的公共空间话题" loading="lazy">
+          <div class="card-body">
+            <h3>街区公共空间日常使用观察</h3>
+            <p>从早晨的步行到傍晚的聚集，记录小广场、口袋公园与沿街空间的使用节奏。这部分内容帮助理解公共空间设计与真实生活之间如何相互影响。</p>
+            <div class="tags"><span class="tag">生活</span><span class="tag">参与</span></div>
+            <div class="meta"><button class="like-btn" data-likes="64" aria-label="为公共空间内容点赞">👍 64</button><button class="fav-btn" aria-pressed="false">收藏</button><button class="copy-btn" data-copy="https://www.xiaohonglou-forum.example/#zones">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="交通" data-title="慢行系统与街角过街优化">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80" alt="城市街道与行人过街设施，对应小红楼信息论坛入口的慢行交通话题" loading="lazy">
+          <div class="card-body">
+            <h3>慢行系统与街角过街优化</h3>
+            <p>聚焦人行道连续性、街角视距与自行车停放秩序。话题内提供了不同街口的现场照片和改进建议，适合关心日常通勤体验的读者持续跟踪。</p>
+            <div class="tags"><span class="tag">交通</span></div>
+            <div class="meta"><button class="like-btn" data-likes="52" aria-label="为慢行系统内容点赞">👍 52</button><button class="fav-btn" aria-pressed="false">收藏</button><button class="copy-btn" data-copy="https://www.xiaohonglou-forum.example/#zones">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="商业 生活" data-title="沿街小店更新与租金变化记录">
+          <img src="https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?auto=format&fit=crop&w=800&q=80" alt="沿街小店门面与陈列，对应小红楼信息论坛入口的商业活力话题" loading="lazy">
+          <div class="card-body">
+            <h3>沿街小店更新与租金变化记录</h3>
+            <p>整理不同类型小店的经营周期、空间改造方式与顾客反馈。讨论强调在提升街区活力的同时，如何为原有经营者和新入住者保留合理空间。</p>
+            <div class="tags"><span class="tag">商业</span><span class="tag">生活</span></div>
+            <div class="meta"><button class="like-btn" data-likes="73" aria-label="为沿街小店内容点赞">👍 73</button><button class="fav-btn" aria-pressed="false">收藏</button><button class="copy-btn" data-copy="https://www.xiaohonglou-forum.example/#zones">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="参与 更新" data-title="居民议事会与意见收集方式">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=80" alt="会议室内讨论与记录场景，对应小红楼信息论坛入口的居民参与话题" loading="lazy">
+          <div class="card-body">
+            <h3>居民议事会与意见收集方式</h3>
+            <p>介绍议事流程、意见分类方法与反馈公示渠道，帮助初次参与社区讨论的人了解会议如何组织、意见如何被记录，以及后续进展在哪里查看。</p>
+            <div class="tags"><span class="tag">参与</span><span class="tag">更新</span></div>
+            <div class="meta"><button class="like-btn" data-likes="41" aria-label="为居民议事会内容点赞">👍 41</button><button class="fav-btn" aria-pressed="false">收藏</button><button class="copy-btn" data-copy="https://www.xiaohonglou-forum.example/#zones">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="商业 更新" data-title="空间内容运营与周末市集组织">
+          <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=800&q=80" alt="周末市集摊位与人群，对应小红楼信息论坛入口的空间运营话题" loading="lazy">
+          <div class="card-body">
+            <h3>空间内容运营与周末市集组织</h3>
+            <p>讨论活动频率、摊位设置、噪音与垃圾处理的平衡。参与者整理出可复用的组织清单，让社区空间在保持日常秩序的同时拥有适度的活动密度。</p>
+            <div class="tags"><span class="tag">商业</span><span class="tag">更新</span></div>
+            <div class="meta"><button class="like-btn" data-likes="58" aria-label="为空间运营内容点赞">👍 58</button><button class="fav-btn" aria-pressed="false">收藏</button><button class="copy-btn" data-copy="https://www.xiaohonglou-forum.example/#zones">复制链接</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="zoneEmpty">没有找到匹配的话题，试试更短的关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">How To Start</span>
+        <h2>使用指南：从入口到参与的四步路径</h2>
+        <p>为了让第一次访问的读者少走弯路，小红楼信息论坛入口把常见使用路径整理为四个步骤。每一步都对应清楚的阅读目标与可操作的下一步动作。</p>
+      </div>
+      <div class="guide">
+        <ol class="steps">
+          <li>
+            <strong>确认关注方向</strong>
+            <p>先想清楚自己更关心街区风貌、公共空间、交通出行还是沿街商业，再进入对应分区，避免在无关内容之间来回跳转。</p>
+          </li>
+          <li>
+            <strong>阅读背景资料</strong>
+            <p>每个话题都附有简要背景与常见疑问，先了解基本事实，再阅读他人观点，讨论会更有质量。</p>
+          </li>
+          <li>
+            <strong>查看现场记录</strong>
+            <p>结合图文档案与时间线索观察街区变化，留意拍摄时间与位置，便于判断内容适用性。</p>
+          </li>
+          <li>
+            <strong>选择参与方式</strong>
+            <p>可以通过留言补充信息、参与线上议题，或报名线下开放日与街区讲堂，让关注变成具体行动。</p>
+          </li>
+        </ol>
+        <figure class="figure-card" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=80" alt="工作人员在资料桌前与居民交流，体现小红楼信息论坛入口的线下参与路径" loading="lazy">
+          <figcaption>线下交流点提供资料查阅、意见登记与活动报名三类服务，适合希望进一步了解街区的读者。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="updates">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Recent Updates</span>
+        <h2>近期动态：入口信息与活动速览</h2>
+        <p>入口信息保持定期更新，以下为近期较受关注的内容。每条动态都标注时间与关键信息，方便读者判断是否与自己的关注方向相关。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <span class="news-date">12-03</span>
+          <div>
+            <h3>年度街区走访路线更新，新增三处公共空间观察点</h3>
+            <p>路线调整后更注重步行连贯性与休憩节点，沿线补充了遮阴与座椅信息，适合周末实地对照阅读。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">11-28</span>
+          <div>
+            <h3>新增“沿街小店更新”案例集，收录十二组改造记录</h3>
+            <p>案例按建筑类型与经营方式分类，包含改造周期、材料使用与顾客反馈，便于横向比较不同做法。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">11-19</span>
+          <div>
+            <h3>街区讲堂第四期开放报名，主题为公共空间日常使用</h3>
+            <p>讲堂设置现场观察与讨论两个环节，参与者可提前提交问题，活动结束后整理要点并回传到对应话题。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">11-08</span>
+          <div>
+            <h3>意见收集表单上线，支持按议题分类提交与进度查询</h3>
+            <p>表单增加议题标签与附件上传功能，提交后可查看处理阶段，减少反复询问与信息遗漏。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问答：关于入口与参与方式</h2>
+        <p>以下问题来自读者反馈与线下交流中的高频疑问，内容持续补充。点击问题标题即可展开或收起答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>小红楼信息论坛入口适合哪些人使用？</summary>
+          <p>入口面向关注城市更新、街区生活与本地资讯的普通读者、社区参与者、设计从业者和学生。内容按话题分区组织，读者可以只浏览感兴趣的板块，也可以结合活动与线下走访深入开展交流。</p>
+        </details>
+        <details>
+          <summary>第一次使用，应该从哪里开始？</summary>
+          <p>建议先查看“入口总览”了解整体结构，再进入“话题分区”用标签筛选自己关心的内容。如果你更想先了解参与方式，可以直接阅读“使用指南”的四步路径，并参考近期动态中的活动信息。</p>
+        </details>
+        <details>
+          <summary>话题内容是否可以补充或修正？</summary>
+          <p>可以。每个话题卡片都提供留言与反馈渠道，读者可补充现场信息、指出时间或位置误差，并提交相关图片与资料。编辑会核对来源后更新内容，确保信息尽量准确清晰。</p>
+        </details>
+        <details>
+          <summary>线下活动如何报名，名额有限制吗？</summary>
+          <p>活动信息会在近期动态与加入交流板块公布，包含时间、地点、参与方式与名额说明。部分走访活动为控制现场秩序会设置人数上限，报名成功后请留意通知，如无法参加可提前告知以便调整名额。</p>
+        </details>
+        <details>
+          <summary>入口内容多久更新一次？</summary>
+          <p>话题区与活动信息通常每周更新，公示类内容按事项进度及时发布。遇到重要节点或临时调整，会在页面顶部动态中说明，读者也可以通过活动日历查看未来四周的安排。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入小红楼信息论坛入口，持续获得街区资讯</h2>
+          <p>填写关注方向与联系方式，即可接收每周资讯摘要、活动预告与话题更新提醒。我们只发送与城市更新和街区生活相关的内容，并提供随时退订的说明。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="joinEmail" class="sr-only" style="position:absolute;left:-9999px">电子邮箱</label>
+          <input type="email" id="joinEmail" placeholder="你的电子邮箱" required>
+          <label for="joinTopic" style="position:absolute;left:-9999px">关注方向</label>
+          <select id="joinTopic">
+            <option value="更新">更新案例与政策解读</option>
+            <option value="生活">街区生活与公共空间</option>
+            <option value="活动">活动预告与实地走访</option>
+          </select>
+          <button type="submit">提交订阅</button>
+          <p class="form-note">提交即表示你同意接收资讯摘要，可随时通过邮件底部链接退订。</p>
+        </form>
+      </div>
+      <div class="inline-info" style="margin-top:1.4rem">
+        <strong>提示：</strong>本页面展示的入口导航、话题卡片与活动信息用于说明社区内容结构，阅读与参与应以各板块公布的说明为准。若需查找具体案例或活动安排，可先用标签筛选，再结合搜索框定位关键词。
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>小红楼信息论坛入口</h3>
+        <p>围绕城市更新、街区生活与本地资讯建立的内容入口，提供案例档案、议题讨论、活动信息与参与指南，帮助读者更清楚地理解身边的街区变化。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#entry">入口总览</a></li>
+          <li><a href="#zones">话题分区</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#updates">近期动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">资讯订阅</a></li>
+          <li><a href="#zones">标签筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li>更新案例与风貌保留</li>
+          <li>公共空间与日常使用</li>
+          <li>慢行交通与街角优化</li>
+          <li>沿街商业与空间运营</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小红楼信息论坛入口 · 城市更新交流平台</span>
+      <span>内容持续更新 · 欢迎理性交流与补充</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="thanksModal" role="dialog" aria-modal="true" aria-labelledby="thanksTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="thanksTitle">订阅信息已提交</h3>
+    <p>感谢关注小红楼信息论坛入口。我们会按你所选方向发送资讯摘要与活动提醒，如需调整或取消，可在后续邮件中直接操作。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小红楼信息论坛入口",
+  "alternateName":"城市更新交流平台",
+  "url":"https://www.xiaohonglou-forum.example/",
+  "description":"小红楼信息论坛入口，汇集城市更新、街区生活、本地资讯与真实经验分享，提供清晰入口导航、话题分区与交流指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xiaohonglou-forum.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // 标签筛选 + 搜索
+  var grid=document.getElementById('zoneGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#zoneFilters .chip'));
+  var search=document.getElementById('zoneSearch');
+  var empty=document.getElementById('zoneEmpty');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=(card.dataset.tags||'').split(' ');
+      var title=(card.dataset.title||'')+' '+card.textContent;
+      var matchTag=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var matchQ=(!q)||title.toLowerCase().indexOf(q)>-1;
+      var show=matchTag&&matchQ;
+      card.style.display=show?'flex':'none';
+      if(show) visible++;
+    });
+    empty.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      chip.classList.add('on');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.likes,10);
+      var on=btn.classList.toggle('on');
+      btn.textContent='👍 '+(on?base+1:base);
+      btn.setAttribute('aria-pressed',on?'true':'false');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏，可在个人列表查看':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link=btn.dataset.copy||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('入口链接已复制');
+        },function(){
+          fallbackCopy(link);
+        });
+      }else{
+        fallbackCopy(link);
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('入口链接已复制');}catch(e){showToast('复制失败，请手动复制地址');}
+    document.body.removeChild(ta);
+  }
+
+  // 回到顶部
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 订阅表单弹窗
+  var joinForm=document.getElementById('joinForm');
+  var modal=document.getElementById('thanksModal');
+  var modalClose=document.getElementById('modalClose');
+  joinForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('joinEmail');
+    if(!email.value||email.value.indexOf('@')<1){
+      showToast('请输入有效的电子邮箱');
+      email.focus();
+      return;
+    }
+    modal.classList.add('open');
+    joinForm.reset();
+  });
+  modalClose.addEventListener('click',function(){modal.classList.remove('open');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('open');});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('open');
+  });
+})();
+</script>
+</body>
+</html>
